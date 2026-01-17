@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sepia">#704214</color>
+    <color name="pale_brown">#9B7B5B</color>
+    <color name="persian_orange">#D98D4A</color>
+    <color name="almond">#F1E1D3</color>
+    <color name="light_almond">#EED9C4</color>
+    <color name="light_gray">#F8F8F8</color>
+</resources>

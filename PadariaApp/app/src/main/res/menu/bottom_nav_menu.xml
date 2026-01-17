@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/outline_favorite_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/navigation_bakery"
+        android:icon="@drawable/outline_bakery_dining_24"
+        android:title="Bakery" />
+
+    <item
+        android:id="@+id/navigation_classification"
+        android:icon="@drawable/outline_mobile_camera_24"
+        android:title="Classification" />
+    <item
+        android:id="@+id/navigation_basket"
+        android:icon="@drawable/outline_shopping_basket"
+        android:title="Basket" />
+</menu>

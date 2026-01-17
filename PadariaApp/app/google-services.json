@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "836417562354",
+    "project_id": "padaria-9e5a2",
+    "storage_bucket": "padaria-9e5a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836417562354:android:3e809baffcec114b0c526b",
+        "android_client_info": {
+          "package_name": "com.yolo.padariaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfL_Uq5dh2PWus7OcC5-XJLNmHLHoudXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
